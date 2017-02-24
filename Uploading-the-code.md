@@ -1,6 +1,6 @@
 Now that you've finished wiring your Arduino to the Nokia screen, let's get started on programming the screen to display something.
 
-* **Please raise your hand if you get stuck or lost on any step**
+* **Please raise your hand if you get stuck or lost at any point**
 
 # Step 1: Download the project
 To download, click the "Clone or download" button on the main page.
