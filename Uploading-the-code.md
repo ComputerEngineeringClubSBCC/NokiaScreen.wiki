@@ -23,6 +23,6 @@ Now go to the options bar under "Sketch -> Include Library -> Add .ZIP Library..
 
 Then select each of the libraries in the "Libraries" folder in the root of the project directory. You will have to navigate to the location where you downloaded the project.
 
-> Note: You will need to do this twice in order to include both the GFX and PCD8544 libraries.
+> **Note: You will need to do this twice in order to include both the GFX and PCD8544 libraries.**
 
 ![Libraries](https://i.imgur.com/cKN7nYw.png)
