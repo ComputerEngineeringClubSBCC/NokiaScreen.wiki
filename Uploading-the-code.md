@@ -32,3 +32,7 @@ Now that you have both of the libraries added to your project, make sure you hav
 > It should be set to "Arduino/Genuino Uno" by default, but if it isn't please change it.
 
 ![Board](https://i.imgur.com/groIxYw.png)
+
+Next, make sure you have the correct port set up. This may differ from computer to computer, however mine is set to "COM6". You can find this option under "Tools -> Port: ... -> COM6"
+
+![COM port](https://i.imgur.com/79i02Ea.png)
