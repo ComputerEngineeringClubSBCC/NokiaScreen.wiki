@@ -16,3 +16,13 @@ Next, go to your downloads folder (or default download location) and extract the
 Once you have the extracted documents, go to the project root and double click "NokiaScreen.ino" to open it with the Arduino IDE
 
 ![Nokia.ino](https://i.imgur.com/CukRZv6.png)
+
+Now go to the options bar under "Sketch -> Include Library -> Add .ZIP Library..."
+
+![adding library](https://i.imgur.com/Bvuc8t3.png)
+
+Then select each of the libraries in the "Libraries" folder in the root of the project directory. You will have to navigate to the location where you downloaded the project.
+
+> Note: You will need to do this twice in order to include both the GFX and PCD8544 libraries.
+
+![Libraries](https://i.imgur.com/cKN7nYw.png)
