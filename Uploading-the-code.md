@@ -12,3 +12,7 @@ Then, click "Download ZIP" to download the entire project as a zipped file.
 Next, go to your downloads folder (or default download location) and extract the file. I used 7-zip.
 
 ![unzip](https://i.imgur.com/Zt9Y6VQ.png)
+
+Once you have the extracted documents, go to the project root and double click "NokiaScreen.ino" to open it with the Arduino IDE
+
+![Nokia.ino](https://i.imgur.com/CukRZv6.png)
