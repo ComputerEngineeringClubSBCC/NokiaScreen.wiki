@@ -1,38 +1,45 @@
 Now that you've finished wiring your Arduino to the Nokia screen, let's get started on programming the screen to display something.
 
-# Download the project
+# Step 1: Download the project
 To download, click the "Clone or download" button on the main page.
 
 ![download Button](https://i.imgur.com/lfqiiIG.png)
 
+# Step 2
 Then, click "Download ZIP" to download the entire project as a zipped file.
 
 ![download Zipped](https://i.imgur.com/mFGaqsX.png)
 
+# Step 3
 Next, go to your downloads folder (or default download location) and extract the file. I used 7-zip.
 
 ![unzip](https://i.imgur.com/Zt9Y6VQ.png)
 
+# Step 4
 Once you have the extracted documents, go to the project root and double click "NokiaScreen.ino" to open it with the Arduino IDE
 
 ![Nokia.ino](https://i.imgur.com/CukRZv6.png)
 
+# Step 5
 Now go to the options bar under "Sketch -> Include Library -> Add .ZIP Library..."
 
 ![adding library](https://i.imgur.com/Bvuc8t3.png)
 
+# Step 6
 Then select each of the libraries in the "Libraries" folder in the root of the project directory. You will have to navigate to the location where you downloaded the project.
 
 > **Note: You will need to do this twice in order to include both the GFX and PCD8544 libraries.**
 
 ![Libraries](https://i.imgur.com/cKN7nYw.png)
 
+# Step 7
 Now that you have both of the libraries added to your project, make sure you have the correct board selected. You can find this option under "Tools -> Board: ... -> Arduino/Genuino Uno" 
 
 > It should be set to "Arduino/Genuino Uno" by default, but if it isn't please change it.
 
 ![Board](https://i.imgur.com/groIxYw.png)
 
+# Step 8
 Next, make sure you have the correct port set up. This may differ from computer to computer, however mine is set to "COM6". You can find this option under "Tools -> Port: ... -> COM6"
 
 ![COM port](https://i.imgur.com/79i02Ea.png)
