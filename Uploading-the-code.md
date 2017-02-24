@@ -30,3 +30,5 @@ Then select each of the libraries in the "Libraries" folder in the root of the p
 Now that you have both of the libraries added to your project, make sure you have the correct board selected. You can find this option under "Tools -> Board: ... -> Arduino/Genuino Uno" 
 
 > It should be set to "Arduino/Genuino Uno" by default, but if it isn't please change it.
+
+![Board](https://i.imgur.com/groIxYw.png)
