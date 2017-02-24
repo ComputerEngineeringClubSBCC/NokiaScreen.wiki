@@ -43,3 +43,13 @@ Now that you have both of the libraries added to your project, make sure you hav
 Next, make sure you have the correct port set up. This may differ from computer to computer, however mine is set to "COM6". You can find this option under "Tools -> Port: ... -> COM6"
 
 ![COM port](https://i.imgur.com/79i02Ea.png)
+
+# Step 9
+Now, verify the code by clicking the check button in the upper left hand corner of the window.
+
+![compiling](https://i.imgur.com/KCH33md.png)
+
+# Step 10
+Finally, it's time to upload the code onto the Arduino.
+
+![uploading](https://i.imgur.com/5oNJFuU.png)
