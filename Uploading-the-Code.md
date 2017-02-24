@@ -61,4 +61,4 @@ If everything worked, you should have a screen that will display a number of dif
 
 ![gif](https://media.giphy.com/media/1tEhQC0EAb8Ji/giphy.gif)
 
-Congratulations! You now have a working Nokia screen. Feel free to play around with the source code to understand how it works so you can create your own cool animations.
+Congratulations! You now have a working Nokia screen. Feel free to play around with the source code to understand how it works so you can create your own cool animations. If you accidentally break everything, don't fret, you can go back to the main page to download the original source code again.
