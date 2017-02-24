@@ -52,6 +52,6 @@ Now, verify the code by clicking the check button in the upper left hand corner 
 ![compiling](https://i.imgur.com/KCH33md.png)
 
 ## Step 10
-Finally, it's time to upload the code onto the Arduino.
+Finally, it's time to upload the code onto the Arduino. Click the right arrow key button next to the verify button in the upper left hand corner of the window.
 
 ![uploading](https://i.imgur.com/5oNJFuU.png)
