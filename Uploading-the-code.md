@@ -58,3 +58,5 @@ Finally, it's time to upload the code onto the Arduino. Click the right arrow ke
 
 ## Finishing up
 If everything worked, you should have a screen that will display a number of different animations and light up the back light. If you had an error while trying to upload, please raise your hand.
+
+![gif](https://media.giphy.com/media/1tEhQC0EAb8Ji/giphy.gif)
