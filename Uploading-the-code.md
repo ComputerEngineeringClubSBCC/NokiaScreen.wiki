@@ -4,3 +4,7 @@ Now that you've finished wiring your Arduino to the Nokia screen, let's get star
 To download, click the "Clone or download" button on the main page.
 
 ![download Button](https://i.imgur.com/lfqiiIG.png)
+
+Then, click "Download ZIP" to download the entire project as a zipped file.
+
+![download Zipped](https://i.imgur.com/mFGaqsX.png)
