@@ -55,3 +55,6 @@ Now, verify the code by clicking the check button in the upper left hand corner 
 Finally, it's time to upload the code onto the Arduino. Click the right arrow key button next to the verify button in the upper left hand corner of the window.
 
 ![uploading](https://i.imgur.com/5oNJFuU.png)
+
+## Finishing up
+If everything worked, you should have a screen that will display a number of different animations and light up the back light. If you had an error while trying to upload, please raise your hand.
