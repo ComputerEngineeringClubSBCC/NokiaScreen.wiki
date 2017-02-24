@@ -8,3 +8,7 @@ To download, click the "Clone or download" button on the main page.
 Then, click "Download ZIP" to download the entire project as a zipped file.
 
 ![download Zipped](https://i.imgur.com/mFGaqsX.png)
+
+Next, go to your downloads folder (or default download location) and extract the file. I used 7-zip.
+
+![unzip](https://i.imgur.com/Zt9Y6VQ.png)
